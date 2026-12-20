@@ -44,8 +44,8 @@ Network status: Adsterra (removed, its creatives could not be filtered), Hilltop
 
 ## Unfinished, and what to do next
 
-- Arabic covers five of the pages (home, tagine, harira, msemen, weekly menu). The rest of the recipes are English only.
-- The weekly menu is the site's recurring commitment: every Friday, both `content/weekly-menu.md` and `content/ar-menu.md`, same week, same shopping list.
+- Arabic covers nine pages (home, tagine, harira, msemen, zaalouk, couscous, mint tea, weekly menu). The remaining recipes are English only.
+- The weekly menu is the recurring commitment: every Friday, `content/weekly-menu.md` and `content/ar-menu.md`.
 
 ## How this site is built and deployed
 
