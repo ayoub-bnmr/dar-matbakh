@@ -23,6 +23,10 @@
     {
       "slug": "pantry",
       "label": "Pantry"
+    },
+    {
+      "slug": "ar",
+      "label": "العربية"
     }
   ],
   "ads": {
