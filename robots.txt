@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://darmatbakh.surge.sh/sitemap.xml
+Sitemap: https://ayoub-bnmr.github.io/dar-matbakh/sitemap.xml
