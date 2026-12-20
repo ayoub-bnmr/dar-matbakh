@@ -1,0 +1,33 @@
+{
+  "name": "Dar Matbakh",
+  "tagline": "Moroccan home cooking in English: family recipes with real quantities, a seven-day menu every Friday, and one shopping list.",
+  "base_url": "https://darmatbakh.surge.sh",
+  "default_lang": "en",
+  "dir": "ltr",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "",
+  "default_image": "assets/share.jpg",
+  "label_home": "Home",
+  "label_updated": "Updated",
+  "label_checked_sep": " · ",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {
+      "slug": "recipes",
+      "label": "Recipes"
+    },
+    {
+      "slug": "weekly-menu",
+      "label": "This week's menu"
+    },
+    {
+      "slug": "pantry",
+      "label": "Pantry"
+    }
+  ],
+  "ads": {
+    "top": "",
+    "bottom": ""
+  },
+  "notfound": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Page not found | Dar Matbakh</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page not found</h1><p>That page does not exist. Start from the <a href=\"/\">home page</a> or the <a href=\"/recipes/\">recipe list</a>.</p></main></body></html>"
+}
