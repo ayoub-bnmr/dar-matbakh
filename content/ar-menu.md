@@ -5,6 +5,8 @@ slug: ar/menu
 layout: article
 lang: ar
 dir: rtl
+print_label: طباعة هذه الصفحة
+label_checked_sep: " · "
 label_home: الرئيسية
 label_updated: آخر تحديث
 date: 2026-12-20
