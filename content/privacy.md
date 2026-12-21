@@ -4,7 +4,7 @@ description: What this site collects, which is very little, and what it does not
 slug: privacy
 layout: page
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 priority: 0.3
 changefreq: yearly
 ---
@@ -14,8 +14,9 @@ changefreq: yearly
 <p>We count page views with a privacy-friendly counter that does not use cookies and does not build a profile of you. It records the page, the referring site and the country, not your name or your address.</p>
 
 <h2>Advertising</h2>
-<p>The site currently carries no advertising. If that changes, this page will say which network is used and what it does before any ad appears, and the ads will not cover the recipe you are reading.</p>
-
+<p>This site carries advertising served by <a href="https://adcash.com/" rel="nofollow noopener">Adcash</a> (Adcash OÜ, Tallinn, Estonia). When a page with an ad loads, your browser asks Adcash's servers for it. Adcash may set or read cookies in your browser and use web beacons to choose, deliver, cap and measure ads. In its own privacy policy Adcash says the information it collects this way can include your IP address, an approximate location derived from it, your browser and operating system, the page you are on, and how you use the site. We give Adcash neither your name nor your email, and we do not see what it holds.</p>
+<p>Gambling and betting, adult and dating advertising are blocked on this site's Adcash account. No ad covers the page you are reading, no ad imitates a download button or a system warning, and nothing plays by itself.</p>
+<p>You can refuse these cookies in your browser settings or delete them at any time; the pages keep working. Adcash's privacy policy, including how to opt out of interest-based advertising, is on <a href="https://adcash.com/" rel="nofollow noopener">adcash.com</a>.</p>
 <h2>Hosting</h2>
 <p>The site is served as static files by a hosting provider, which keeps standard server logs for security and reliability. We do not have access to anything beyond those logs.</p>
 
