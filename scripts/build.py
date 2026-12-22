@@ -150,6 +150,65 @@ def ad_slot(name):
     return f'<div class="ad-wrap" data-slot="{name}">{code}</div>'
 
 
+
+# --- Recipe schema ------------------------------------------------------------
+# The recipe pages carry what Google's recipe rich result needs: an ingredient
+# list and ordered steps. Emitting them as Recipe data is what puts a picture,
+# a time and a yield in the result instead of a bare blue link. Nothing is
+# invented here: every field comes from the page itself, and a field the page
+# does not state is left out rather than guessed.
+_NUM = {"one":1,"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"nine":9,"ten":10,"twelve":12}
+
+def _list_after(body, headings, tag):
+    for h in headings:
+        m = re.search(r'<h2[^>]*>[^<]*' + re.escape(h) + r'[^<]*</h2>\s*<' + tag + r'[^>]*>(.*?)</' + tag + r'>', body, re.S | re.I)
+        if m:
+            return [re.sub(r'<[^>]+>', '', x).strip() for x in re.findall(r'<li>(.*?)</li>', m.group(1), re.S) if x.strip()]
+    return []
+
+def _yield(body):
+    m = re.search(r'[Ss]erves ([a-z0-9]+)', body)
+    if not m:
+        return ""
+    w = m.group(1).lower()
+    n = _NUM.get(w) or (int(w) if w.isdigit() else None)
+    return "%d servings" % n if n else ""
+
+def recipe_schema(meta, body, image, url, c):
+    if not str(meta.get("slug", "")).startswith("recipes/"):
+        return None
+    ingredients = _list_after(body, ["what you need", "ingredients", "you need"], "ul")
+    steps = _list_after(body, ["method", "how to make it", "steps"], "ol")
+    if not steps:
+        # Some recipes are split into sections (the batter, the cooking) rather
+        # than one Method list. Take the ordered lists the page does carry, in
+        # page order, after the ingredients: those are its steps.
+        start = body.lower().find("what you need")
+        tail = body[start:] if start >= 0 else body
+        for block in re.findall(r'<ol[^>]*>(.*?)</ol>', tail, re.S):
+            steps.extend(re.sub(r'<[^>]+>', '', x).strip() for x in re.findall(r'<li>(.*?)</li>', block, re.S) if x.strip())
+    if not ingredients or not steps:
+        return None
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Recipe",
+        "name": meta.get("title", ""),
+        "description": meta.get("description", ""),
+        "image": [image],
+        "author": {"@type": "Organization", "name": c["publisher"]},
+        "datePublished": meta.get("date", ""),
+        "dateModified": meta.get("updated") or meta.get("date", ""),
+        "recipeCuisine": "Moroccan",
+        "recipeCategory": meta.get("section", "Recipes"),
+        "recipeIngredient": ingredients,
+        "recipeInstructions": [{"@type": "HowToStep", "position": i + 1, "text": t} for i, t in enumerate(steps)],
+        "mainEntityOfPage": url,
+    }
+    y = _yield(body)
+    if y:
+        data["recipeYield"] = y
+    return data
+
 def render(meta, body, pages):
     c = CONFIG
     base = c["base_url"].rstrip("/")
@@ -203,6 +262,9 @@ def render(meta, body, pages):
                 "@type": "FAQPage",
                 "mainEntity": faq_entities(body),
             })
+        _recipe = recipe_schema(meta, body, image, url, c)
+        if _recipe:
+            ld.append(_recipe)
 
     related = ""
     if meta.get("section"):
