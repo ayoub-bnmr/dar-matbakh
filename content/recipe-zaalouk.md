@@ -5,39 +5,49 @@ slug: recipes/zaalouk
 layout: article
 section: Recipes
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 priority: 0.6
 changefreq: monthly
 ---
-<p class="lead">Zaalouk is aubergine and tomato cooked down with garlic, cumin and paprika until it is thick enough to scoop with bread. It is served warm or cold, as a side, as part of a spread, or on its own with bread for dinner.</p>
+<p class="lead">Zaalouk is a salad that is cooked, and the mistake people make is undercooking the aubergine. It needs to collapse completely before the tomato goes in, otherwise you get cubes in sauce instead of a soft, smoky salad. This serves four as a side and takes about forty minutes.</p>
 
-<p>Serves 4 as a side. About 15 minutes of work, 45 minutes total.</p>
-
-<h2>Ingredients</h2>
+<h2>What you need</h2>
 <ul>
-<li>2 large aubergines, about 800 g</li>
-<li>500 g ripe tomatoes, peeled and chopped, or a 400 g tin</li>
-<li>3 garlic cloves, crushed</li>
-<li>1 teaspoon sweet paprika</li>
-<li>1 teaspoon ground cumin</li>
-<li>1/2 teaspoon salt</li>
+<li>2 large aubergines, peeled and cut into cubes</li>
+<li>4 ripe tomatoes, grated, or 400 g tinned</li>
+<li>3 cloves of garlic, crushed</li>
+<li>1 teaspoon cumin, 1 teaspoon paprika, salt</li>
 <li>3 tablespoons olive oil</li>
-<li>1 small bunch coriander or parsley, chopped</li>
-<li>A squeeze of lemon, optional</li>
+<li>A handful of chopped coriander and parsley</li>
+<li>A squeeze of lemon</li>
 </ul>
 
 <h2>Method</h2>
 <ol>
-<li>Prick the aubergines and cook them whole over a flame, under a grill, or in a hot oven at 220 C for 30 to 40 minutes, until the skin is blackened and the flesh has collapsed. Turning them once or twice.</li>
-<li>Let them cool enough to handle, then scoop the flesh out and discard the skin and as much water as you can press out with a spoon. This is the step that stops zaalouk going watery in the pan.</li>
-<li>In a wide pan, heat the olive oil and cook the garlic for 30 seconds, then add the paprika and cumin and stir for another 30 seconds. Spices burnt here taste bitter, so keep the heat moderate.</li>
-<li>Add the tomatoes and salt and cook 15 minutes over medium heat, until the tomato has broken down and the water has mostly gone.</li>
-<li>Add the aubergine flesh and mash it into the tomato with a fork or a wooden spoon. Cook 10 to 15 minutes more, stirring often, until the mixture is thick and pulls away from the sides of the pan.</li>
-<li>Stir in the chopped herbs off the heat. Taste, add lemon if it needs lift, and serve warm or cold.</li>
+<li>Heat the oil in a wide pan and add the aubergine with a pinch of salt. Cook, stirring, until it collapses and darkens, about fifteen minutes.</li>
+<li>Add the garlic and the spices, and stir for a minute, until they smell.</li>
+<li>Add the grated tomato and cook uncovered on medium heat, stirring, until the water is gone and the mixture is thick, about fifteen minutes.</li>
+<li>Add the herbs and a squeeze of lemon at the end, off the heat.</li>
 </ol>
 
-<h2>Notes</h2>
+<h2>Why the aubergine comes first</h2>
+<p>Aubergine releases a lot of water and takes time to soften. If you add the tomato at the same time, the aubergine steams in tomato juice and never gets the browned, smoky edge that gives zaalouk its taste. Cook it alone first, in a wide pan so the water evaporates rather than collecting.</p>
+
+<h2>Troubleshooting</h2>
 <ul>
-<li><strong>Charring the skin is not optional.</strong> The smoky taste is most of what makes zaalouk worth eating. A grill works as well as a flame.</li>
-<li><strong>It keeps</strong> four days in the fridge and improves on day two. Bring it to room temperature before serving; cold from the fridge it tastes of nothing.</li>
+<li><strong>Watery:</strong> the pan was too small, or the heat too low. Cook uncovered until the water is gone.</li>
+<li><strong>Bitter:</strong> the aubergine was old, or undercooked. Salting the cubes for fifteen minutes before cooking helps.</li>
+<li><strong>Too oily:</strong> aubergine absorbs oil fast. Add the oil in two goes, and let the first one be absorbed before the second.</li>
 </ul>
+
+<h2>Serving</h2>
+<p>Warm or at room temperature, with bread. It keeps three days in the fridge and tastes better the next day.</p>
+
+<h2>If you want the whole set</h2>
+<p>This is one of the recipes in <a href="https://payhip.com/b/0glKf" rel="nofollow sponsored">31 Moroccan recipes, step by step</a>, with the same method for the rest of the salads.</p>
+
+<h2>Questions</h2>
+<h3>Can I grill the aubergine instead?</h3>
+<p>Yes. Grilling whole aubergines until the skin blackens gives a smokier result, and it is worth the extra step.</p>
+<h3>Can I make it in advance?</h3>
+<p>Yes, and it is better made a day ahead. Bring it to room temperature before serving.</p>

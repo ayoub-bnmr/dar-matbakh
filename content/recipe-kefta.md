@@ -5,52 +5,52 @@ slug: recipes/kefta-mkawra
 layout: article
 section: Recipes
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 priority: 0.6
 changefreq: monthly
 ---
-<p class="lead">Kefta mkawra is minced beef or lamb rolled into small balls, poached in a tomato sauce with cumin and paprika, and finished with eggs cracked straight into the pan. It is a weeknight dish: 45 minutes, one pan, and bread to mop the sauce.</p>
+<p class="lead">Kefta mkawra is meatballs in tomato and egg, and it is a weeknight dish: it takes forty minutes and it does not need a tagine. The two things that decide it are the binding in the meatballs and the sauce reducing enough to hold them. This serves four.</p>
 
-<p>Serves 4. About 20 minutes of work.</p>
-
-<h2>Ingredients</h2>
-<p><strong>For the meatballs</strong></p>
+<h2>What you need</h2>
 <ul>
-<li>500 g minced beef or lamb, not too lean</li>
-<li>1 small onion, grated and squeezed dry</li>
-<li>2 garlic cloves, crushed</li>
-<li>1 teaspoon ground cumin</li>
-<li>1 teaspoon sweet paprika</li>
-<li>1/2 teaspoon ground coriander</li>
-<li>2 tablespoons chopped parsley</li>
-<li>Salt and black pepper</li>
-</ul>
-<p><strong>For the sauce</strong></p>
-<ul>
-<li>700 g ripe tomatoes, blended and strained, or two 400 g tins</li>
-<li>1 onion, finely chopped</li>
-<li>2 garlic cloves, crushed</li>
-<li>1 teaspoon ground cumin</li>
-<li>1/2 teaspoon sweet paprika</li>
-<li>1/2 teaspoon hot paprika or a pinch of cayenne</li>
-<li>3 tablespoons olive oil</li>
-<li>4 eggs</li>
-<li>Chopped coriander, to finish</li>
+<li>500 g minced beef or lamb</li>
+<li>1 small onion, grated and squeezed</li>
+<li>2 tablespoons chopped parsley and coriander</li>
+<li>1 teaspoon cumin, 1 teaspoon paprika, salt, pepper</li>
+<li>1 egg for the mixture, plus 2 to 3 eggs for the top</li>
+<li>4 tomatoes, grated, or 400 g tinned</li>
+<li>2 cloves of garlic, crushed</li>
+<li>2 tablespoons olive oil</li>
 </ul>
 
-<h2>Method</h2>
+<h2>The meatballs</h2>
+<p>Mix the mince with the grated onion, herbs, spices and one egg. Work it for a minute, no more. Roll into small balls, about the size of a walnut: small balls cook through in the sauce without drying.</p>
+<p>The onion must be squeezed dry. Wet onion makes the mixture loose and the balls fall apart in the pan.</p>
+
+<h2>The sauce</h2>
 <ol>
-<li>Mix the minced meat with the grated onion, garlic, spices, parsley, salt and pepper. Work it with your hand for a minute until it holds together, then roll into balls about 3 cm across. Wet your hands to stop it sticking.</li>
-<li>In a wide pan, soften the chopped onion in the olive oil for 8 minutes. Add the garlic and the spices and stir 1 minute.</li>
-<li>Add the tomato and a good pinch of salt. Simmer 15 minutes, until the sauce thickens and darkens. It should be thick enough that a spoon dragged across the pan leaves a line.</li>
-<li>Slide the meatballs into the sauce, spacing them out. Do not stir; shaking the pan keeps them whole. Cover and cook 12 to 15 minutes, turning them once gently.</li>
-<li>Make four small hollows in the sauce between the meatballs and crack an egg into each. Cover and cook 4 to 6 minutes: the whites set, the yolks stay soft. If you like set yolks, give it 8.</li>
-<li>Scatter coriander over and take the pan to the table.</li>
+<li>Heat the oil, add the garlic for thirty seconds, then the grated tomato, cumin, paprika, salt and pepper.</li>
+<li>Cook ten minutes, until the tomato darkens and thickens.</li>
+<li>Add a glass of water, bring to a simmer, and slide in the meatballs.</li>
+<li>Cover and cook fifteen minutes, turning the pan gently rather than stirring, so the balls stay whole.</li>
+<li>Break the eggs over the top, cover, and cook five minutes until just set.</li>
 </ol>
 
-<h2>Notes</h2>
+<h2>Troubleshooting</h2>
 <ul>
-<li><strong>Do not brown the meatballs first.</strong> Poaching them in the sauce is what keeps them soft and flavours the sauce.</li>
-<li><strong>Eggs:</strong> break each into a cup first, then slide it in. A broken yolk in the pan is not a disaster but it is not the dish either.</li>
-<li><strong>Variation:</strong> a handful of peas or a chopped green pepper added with the meatballs turns it into a fuller one-pot dinner.</li>
+<li><strong>Meatballs breaking:</strong> the mixture was too wet, or the sauce was boiling rather than simmering.</li>
+<li><strong>Sauce too thin:</strong> reduce it uncovered before adding the eggs.</li>
+<li><strong>Eggs overcooked:</strong> five minutes covered is enough. They keep cooking in the hot sauce.</li>
 </ul>
+
+<h2>Serving</h2>
+<p>In the pan, with bread. Rice works too, but bread is what it is made for.</p>
+
+<h2>If you want the whole set</h2>
+<p>This is one of the recipes in <a href="https://payhip.com/b/0glKf" rel="nofollow sponsored">31 Moroccan recipes, step by step</a>, with the same method for the rest of the everyday dishes.</p>
+
+<h2>Questions</h2>
+<h3>Can I use chicken mince?</h3>
+<p>Yes, but add a little olive oil to the mixture, because chicken mince is leaner and the balls dry faster.</p>
+<h3>Can I make it ahead?</h3>
+<p>Yes, up to the meatball stage. Reheat in the sauce and add the eggs just before serving.</p>
