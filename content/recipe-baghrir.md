@@ -5,40 +5,54 @@ slug: recipes/baghrir
 layout: article
 section: Recipes
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 priority: 0.6
 changefreq: monthly
 ---
-<p class="lead">Baghrir are pale, spongy pancakes that are cooked on one side only. The top fills with tiny holes as they cook, and that is the whole point: the holes hold the honey and butter you pour over them. They are a breakfast dish, eaten with mint tea.</p>
+<p class="lead">Baghrir is judged by its holes. A thousand holes come from two things: a batter that has fermented long enough, and a pan at the right heat. Nothing else in the recipe is difficult. This makes about fifteen pancakes, and needs an hour of waiting.</p>
 
-<p>Makes about 12. 10 minutes of work plus 30 minutes resting the batter.</p>
-
-<h2>Ingredients</h2>
+<h2>What you need</h2>
 <ul>
 <li>250 g fine semolina</li>
 <li>50 g plain flour</li>
-<li>1 teaspoon active dry yeast</li>
-<li>1 teaspoon sugar</li>
-<li>1/2 teaspoon salt</li>
-<li>500 ml warm water</li>
+<li>1 teaspoon dried yeast</li>
 <li>1/2 teaspoon baking powder</li>
-<li>Butter and honey, to serve</li>
+<li>1/2 teaspoon salt</li>
+<li>About 500 ml warm water</li>
 </ul>
 
-<h2>Method</h2>
+<h2>The batter</h2>
+<p>Mix the semolina, flour, yeast, salt and water into a smooth batter, thinner than pancake batter and closer to single cream. Blend it for a minute if you have a blender: the smoothness matters, because lumps block the bubbles.</p>
+<p>Cover and leave in a warm place for at least an hour, until the surface is foamy and the batter has risen. This fermentation is the whole recipe. A batter mixed and cooked immediately will taste flat and will not hole.</p>
+
+<h2>Cooking</h2>
 <ol>
-<li>Mix the semolina, flour, yeast, sugar and salt. Add the warm water gradually, whisking, until you have a smooth batter the consistency of single cream. A few lumps are fine; they will disappear as it rests.</li>
-<li>Cover and leave it somewhere warm for 30 minutes, until it is bubbly and has risen slightly.</li>
-<li>Whisk in the baking powder just before cooking. This is what makes the holes.</li>
-<li>Heat a non-stick pan over medium heat. Do not oil it.</li>
-<li>Pour a small ladle of batter into the centre and spread it gently into a circle about 10 cm across. Cook it on one side only, 2 to 3 minutes: the surface goes from wet to covered in tiny holes and looks dry. Do not turn it.</li>
-<li>Slide it onto a plate, hole side up, and keep going. Stack them; they do not stick.</li>
-<li>Serve with a dish of melted butter and honey mixed together, to dip or pour.</li>
+<li>Stir the baking powder into the rested batter just before cooking.</li>
+<li>Heat a flat non-stick pan on medium. Do not oil it: oil stops the batter from setting in the pattern that makes the holes.</li>
+<li>Pour a ladle of batter and spread it lightly. Wait.</li>
+<li>The holes appear as the water evaporates. Do not flip. Baghrir cooks on one side only.</li>
+<li>When the surface is dry and full of holes, lift it out onto a cloth.</li>
 </ol>
 
-<h2>Notes</h2>
+<h2>Troubleshooting</h2>
 <ul>
-<li><strong>No holes?</strong> Either the batter is too thick (add water until it pours like cream), the pan is too hot (the surface sets before the bubbles form), or the baking powder went in too early and lost its strength.</li>
-<li><strong>One side only.</strong> Turning a baghrir gives you a pancake with no holes and no reason to exist.</li>
-<li><strong>Keeping:</strong> they are best straight from the pan but reheat acceptably in a dry pan, covered, for a minute.</li>
+<li><strong>No holes:</strong> the batter did not ferment enough, or the pan was too hot and set the surface before the bubbles formed.</li>
+<li><strong>Holes but raw inside:</strong> the pan was too hot. Lower the heat and give it longer.</li>
+<li><strong>Batter too thick:</strong> add water a spoon at a time. It should pour, not drop.</li>
+<li><strong>Sticks to the pan:</strong> the pan was not hot enough at the start.</li>
 </ul>
+
+<h2>Serving</h2>
+<p>Baghrir is served with honey and melted butter, or with a syrup of honey and orange blossom water. In Ramadan it appears on the table with harira and dates, and at breakfast with mint tea.</p>
+
+<h2>Keeping them</h2>
+<p>They keep two days in a cloth, and they freeze well with paper between them. Reheat in a dry pan, briefly, or they dry out.</p>
+
+<h2>If you want the whole set</h2>
+<p>This is one of the recipes in <a href="https://payhip.com/b/0glKf" rel="nofollow sponsored">31 Moroccan recipes, step by step</a>, with the same method for the rest of the breakfast table.</p>
+
+<h2>Questions</h2>
+<h3>Can I make it without semolina?</h3>
+<p>No, not really. The semolina is what gives baghrir its texture. With flour only you get a different pancake.</p>
+<h3>Why only one side?</h3>
+<p>Because the holes are the top. Flipping it destroys the pattern that makes baghrir what it is.</p>
