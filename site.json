@@ -1,64 +1,64 @@
 {
-  "name": "Dar Matbakh",
-  "tagline": "Moroccan home cooking in English: family recipes with real quantities, a seven-day menu every Friday, and one shopping list.",
-  "base_url": "https://ayoub-bnmr.github.io/dar-matbakh",
-  "default_lang": "en",
-  "dir": "ltr",
-  "publisher": "Ayoub Bnmr",
-  "goatcounter": "https://darmatbakh.goatcounter.com/count",
-  "default_image": "assets/share.jpg",
-  "label_home": "Home",
-  "label_updated": "Updated",
-  "label_checked_sep": " · ",
-  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
-  "nav": [
-    {
-      "slug": "recipes",
-      "label": "Recipes"
-    },
-    {
-      "slug": "weekly-menu",
-      "label": "This week's menu"
-    },
-    {
-      "slug": "pantry",
-      "label": "Pantry"
-    },
-    {
-      "slug": "ar",
-      "label": "العربية"
-    }
-  ],
-  "ads": {
-    "top": "",
-    "mid": "",
-    "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
+ "name": "Dar Matbakh",
+ "tagline": "Moroccan home cooking in English: family recipes with real quantities, a seven-day menu every Friday, and one shopping list.",
+ "base_url": "https://ayoub-bnmr.github.io/dar-matbakh",
+ "default_lang": "en",
+ "dir": "ltr",
+ "publisher": "Ayoub Bnmr",
+ "goatcounter": "https://darmatbakh.goatcounter.com/count",
+ "default_image": "assets/share.jpg",
+ "label_home": "Home",
+ "label_updated": "Updated",
+ "label_checked_sep": " · ",
+ "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+ "nav": [
+  {
+   "slug": "recipes",
+   "label": "Recipes"
   },
-  "notfound": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Page not found | Dar Matbakh</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page not found</h1><p>That page does not exist. Start from the <a href=\"/\">home page</a> or the <a href=\"/recipes/\">recipe list</a>.</p></main></body></html>",
-  "nav_ar": [
-    {
-      "slug": "ar/tagine",
-      "label": "وصفات"
-    },
-    {
-      "slug": "ar/menu",
-      "label": "قائمة الأسبوع"
-    },
-    {
-      "slug": "ar/harira",
-      "label": "الحريرة"
-    },
-    {
-      "slug": "ar/msemen",
-      "label": "المسمن"
-    },
-    {
-      "slug": "",
-      "label": "English"
-    }
-  ],
-  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
-  "footer_note": "Prices are checked monthly; confirm the price at the market before you buy.",
-  "daily_label": "Today's pick from the kitchen",
-  "daily_label_ar": "اختيار اليوم من المطبخ"
+  {
+   "slug": "weekly-menu",
+   "label": "This week's menu"
+  },
+  {
+   "slug": "pantry",
+   "label": "Pantry"
+  },
+  {
+   "slug": "ar",
+   "label": "العربية"
+  }
+ ],
+ "ads": {
+  "top": "",
+  "mid": "",
+  "bottom": ""
+ },
+ "notfound": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Page not found | Dar Matbakh</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page not found</h1><p>That page does not exist. Start from the <a href=\"/\">home page</a> or the <a href=\"/recipes/\">recipe list</a>.</p></main></body></html>",
+ "nav_ar": [
+  {
+   "slug": "ar/tagine",
+   "label": "وصفات"
+  },
+  {
+   "slug": "ar/menu",
+   "label": "قائمة الأسبوع"
+  },
+  {
+   "slug": "ar/harira",
+   "label": "الحريرة"
+  },
+  {
+   "slug": "ar/msemen",
+   "label": "المسمن"
+  },
+  {
+   "slug": "",
+   "label": "English"
+  }
+ ],
+ "ads_lib": "",
+ "footer_note": "Prices are checked monthly; confirm the price at the market before you buy.",
+ "daily_label": "Today's pick from the kitchen",
+ "daily_label_ar": "اختيار اليوم من المطبخ"
 }
